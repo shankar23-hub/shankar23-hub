@@ -30,10 +30,10 @@
 
 <br />
 
-<img src="https://img.shields.io/badge/Full--Stack%20Web%20Developer-6D28D9?style=for-the-badge&labelColor=0B0A14" alt="Full-Stack Web Developer" />
-<img src="https://img.shields.io/badge/Mobile%20App%20Developer-7C3AED?style=for-the-badge&labelColor=0B0A14" alt="Mobile App Developer" />
-<img src="https://img.shields.io/badge/UI%2FUX%20Designer-8B5CF6?style=for-the-badge&labelColor=0B0A14" alt="UI/UX Designer" />
-<img src="https://img.shields.io/badge/India-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=A78BFA&labelColor=0B0A14" alt="India" />
+<img src="https://img.shields.io/badge/Full--Stack%20Web%20Developer-D97757?style=for-the-badge&labelColor=141413" alt="Full-Stack Web Developer" />
+<img src="https://img.shields.io/badge/Mobile%20App%20Developer-C96747?style=for-the-badge&labelColor=141413" alt="Mobile App Developer" />
+<img src="https://img.shields.io/badge/UI%2FUX%20Designer-B85A3A?style=for-the-badge&labelColor=141413" alt="UI/UX Designer" />
+<img src="https://img.shields.io/badge/India-8F4229?style=for-the-badge&logo=googlemaps&logoColor=F0B7A4&labelColor=141413" alt="India" />
 
 <br />
 <br />
@@ -43,16 +43,16 @@
 <br />
 <br />
 
-<a href="https://gshankaranarayanan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-gshankaranarayanan.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B0A14" alt="Portfolio" /></a>
-<a href="https://github.com/shankar23-hub"><img src="https://img.shields.io/badge/GitHub-shankar23--hub-6D28D9?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0A14" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-Shankaranarayanan%20G-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0A14" alt="LinkedIn" /></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-4C1D95?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0A14" alt="Email" /></a>
+<a href="https://gshankaranarayanan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-gshankaranarayanan.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=FAF9F5&labelColor=141413" alt="Portfolio" /></a>
+<a href="https://github.com/shankar23-hub"><img src="https://img.shields.io/badge/GitHub-shankar23--hub-C96747?style=for-the-badge&logo=github&logoColor=FAF9F5&labelColor=141413" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-Shankaranarayanan%20G-B85A3A?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=141413" alt="LinkedIn" /></a>
+<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-8F4229?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=141413" alt="Email" /></a>
 
 <br />
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=shankar23-hub&label=Profile%20Views&color=8B5CF6&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/shankar23-hub?label=Followers&style=for-the-badge&color=6D28D9&labelColor=0B0A14&logo=github" alt="Followers" />
+<img src="https://komarev.com/ghpvc/?username=shankar23-hub&label=Profile%20Views&color=D97757&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/shankar23-hub?label=Followers&style=for-the-badge&color=B85A3A&labelColor=141413&logo=github&logoColor=FAF9F5" alt="Followers" />
 
 </div>
 
@@ -84,45 +84,45 @@ I care deeply about turning complex workflows into clean, approachable interface
 
 **Frontend & Interactive UI**
 
-<img src="https://img.shields.io/badge/HTML5-0B0A14?style=for-the-badge&logo=html5&logoColor=A78BFA" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-0B0A14?style=for-the-badge&logo=css3&logoColor=A78BFA" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-0B0A14?style=for-the-badge&logo=javascript&logoColor=A78BFA" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-0B0A14?style=for-the-badge&logo=typescript&logoColor=A78BFA" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-0B0A14?style=for-the-badge&logo=react&logoColor=A78BFA" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-0B0A14?style=for-the-badge&logo=nextdotjs&logoColor=A78BFA" alt="Next.js" />
-<img src="https://img.shields.io/badge/Three.js-0B0A14?style=for-the-badge&logo=threedotjs&logoColor=A78BFA" alt="Three.js" />
-<img src="https://img.shields.io/badge/GSAP-0B0A14?style=for-the-badge&logo=greensock&logoColor=A78BFA" alt="GSAP" />
-<img src="https://img.shields.io/badge/Framer%20Motion-0B0A14?style=for-the-badge&logo=framer&logoColor=A78BFA" alt="Framer Motion" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0B0A14?style=for-the-badge&logo=tailwindcss&logoColor=A78BFA" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/HTML5-141413?style=for-the-badge&logo=html5&logoColor=D97757" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-141413?style=for-the-badge&logo=css3&logoColor=D97757" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-141413?style=for-the-badge&logo=javascript&logoColor=D97757" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-141413?style=for-the-badge&logo=typescript&logoColor=D97757" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-141413?style=for-the-badge&logo=react&logoColor=D97757" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-141413?style=for-the-badge&logo=nextdotjs&logoColor=D97757" alt="Next.js" />
+<img src="https://img.shields.io/badge/Three.js-141413?style=for-the-badge&logo=threedotjs&logoColor=D97757" alt="Three.js" />
+<img src="https://img.shields.io/badge/GSAP-141413?style=for-the-badge&logo=greensock&logoColor=D97757" alt="GSAP" />
+<img src="https://img.shields.io/badge/Framer%20Motion-141413?style=for-the-badge&logo=framer&logoColor=D97757" alt="Framer Motion" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-141413?style=for-the-badge&logo=tailwindcss&logoColor=D97757" alt="Tailwind CSS" />
 
 <br />
 
 **Mobile, Backend & Data**
 
-<img src="https://img.shields.io/badge/Kotlin-0B0A14?style=for-the-badge&logo=kotlin&logoColor=A78BFA" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Jetpack%20Compose-0B0A14?style=for-the-badge&logo=jetpackcompose&logoColor=A78BFA" alt="Jetpack Compose" />
-<img src="https://img.shields.io/badge/Node.js-0B0A14?style=for-the-badge&logo=nodedotjs&logoColor=A78BFA" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express-0B0A14?style=for-the-badge&logo=express&logoColor=A78BFA" alt="Express" />
-<img src="https://img.shields.io/badge/Python-0B0A14?style=for-the-badge&logo=python&logoColor=A78BFA" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-0B0A14?style=for-the-badge&logo=fastapi&logoColor=A78BFA" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Flask-0B0A14?style=for-the-badge&logo=flask&logoColor=A78BFA" alt="Flask" />
-<img src="https://img.shields.io/badge/Prisma-0B0A14?style=for-the-badge&logo=prisma&logoColor=A78BFA" alt="Prisma" />
-<img src="https://img.shields.io/badge/PostgreSQL-0B0A14?style=for-the-badge&logo=postgresql&logoColor=A78BFA" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MongoDB-0B0A14?style=for-the-badge&logo=mongodb&logoColor=A78BFA" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Supabase-0B0A14?style=for-the-badge&logo=supabase&logoColor=A78BFA" alt="Supabase" />
+<img src="https://img.shields.io/badge/Kotlin-141413?style=for-the-badge&logo=kotlin&logoColor=D97757" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-141413?style=for-the-badge&logo=jetpackcompose&logoColor=D97757" alt="Jetpack Compose" />
+<img src="https://img.shields.io/badge/Node.js-141413?style=for-the-badge&logo=nodedotjs&logoColor=D97757" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-141413?style=for-the-badge&logo=express&logoColor=D97757" alt="Express" />
+<img src="https://img.shields.io/badge/Python-141413?style=for-the-badge&logo=python&logoColor=D97757" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-141413?style=for-the-badge&logo=fastapi&logoColor=D97757" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-141413?style=for-the-badge&logo=flask&logoColor=D97757" alt="Flask" />
+<img src="https://img.shields.io/badge/Prisma-141413?style=for-the-badge&logo=prisma&logoColor=D97757" alt="Prisma" />
+<img src="https://img.shields.io/badge/PostgreSQL-141413?style=for-the-badge&logo=postgresql&logoColor=D97757" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MongoDB-141413?style=for-the-badge&logo=mongodb&logoColor=D97757" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Supabase-141413?style=for-the-badge&logo=supabase&logoColor=D97757" alt="Supabase" />
 
 <br />
 
 **AI, Voice & Design Tooling**
 
-<img src="https://img.shields.io/badge/PyTorch-0B0A14?style=for-the-badge&logo=pytorch&logoColor=A78BFA" alt="PyTorch" />
-<img src="https://img.shields.io/badge/Hugging%20Face-0B0A14?style=for-the-badge&logo=huggingface&logoColor=A78BFA" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/DuckDB-0B0A14?style=for-the-badge&logo=duckdb&logoColor=A78BFA" alt="DuckDB" />
-<img src="https://img.shields.io/badge/Docker-0B0A14?style=for-the-badge&logo=docker&logoColor=A78BFA" alt="Docker" />
-<img src="https://img.shields.io/badge/Figma-0B0A14?style=for-the-badge&logo=figma&logoColor=A78BFA" alt="Figma" />
-<img src="https://img.shields.io/badge/Adobe%20XD-0B0A14?style=for-the-badge&logo=adobexd&logoColor=A78BFA" alt="Adobe XD" />
-<img src="https://img.shields.io/badge/Git-0B0A14?style=for-the-badge&logo=git&logoColor=A78BFA" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-0B0A14?style=for-the-badge&logo=github&logoColor=A78BFA" alt="GitHub" />
+<img src="https://img.shields.io/badge/PyTorch-141413?style=for-the-badge&logo=pytorch&logoColor=D97757" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Hugging%20Face-141413?style=for-the-badge&logo=huggingface&logoColor=D97757" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/DuckDB-141413?style=for-the-badge&logo=duckdb&logoColor=D97757" alt="DuckDB" />
+<img src="https://img.shields.io/badge/Docker-141413?style=for-the-badge&logo=docker&logoColor=D97757" alt="Docker" />
+<img src="https://img.shields.io/badge/Figma-141413?style=for-the-badge&logo=figma&logoColor=D97757" alt="Figma" />
+<img src="https://img.shields.io/badge/Adobe%20XD-141413?style=for-the-badge&logo=adobexd&logoColor=D97757" alt="Adobe XD" />
+<img src="https://img.shields.io/badge/Git-141413?style=for-the-badge&logo=git&logoColor=D97757" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-141413?style=for-the-badge&logo=github&logoColor=D97757" alt="GitHub" />
 
 </div>
 
@@ -134,12 +134,12 @@ Across my active projects, I am combining full-stack product engineering with re
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Next.js%2016-0B0A14?style=for-the-badge&logo=nextdotjs&logoColor=A78BFA" alt="Next.js 16" />
-<img src="https://img.shields.io/badge/FastAPI-0B0A14?style=for-the-badge&logo=fastapi&logoColor=A78BFA" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Three.js%20%2F%20WebGL-0B0A14?style=for-the-badge&logo=threedotjs&logoColor=A78BFA" alt="Three.js / WebGL" />
-<img src="https://img.shields.io/badge/WebGPU%20%2F%20Qwen3-0B0A14?style=for-the-badge&logo=huggingface&logoColor=A78BFA" alt="WebGPU / Qwen3" />
-<img src="https://img.shields.io/badge/Supabase%20%26%20Prisma-0B0A14?style=for-the-badge&logo=supabase&logoColor=A78BFA" alt="Supabase & Prisma" />
-<img src="https://img.shields.io/badge/Jetpack%20Compose-0B0A14?style=for-the-badge&logo=android&logoColor=A78BFA" alt="Jetpack Compose" />
+<img src="https://img.shields.io/badge/Next.js%2016-141413?style=for-the-badge&logo=nextdotjs&logoColor=D97757" alt="Next.js 16" />
+<img src="https://img.shields.io/badge/FastAPI-141413?style=for-the-badge&logo=fastapi&logoColor=D97757" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Three.js%20%2F%20WebGL-141413?style=for-the-badge&logo=threedotjs&logoColor=D97757" alt="Three.js / WebGL" />
+<img src="https://img.shields.io/badge/WebGPU%20%2F%20Qwen3-141413?style=for-the-badge&logo=huggingface&logoColor=D97757" alt="WebGPU / Qwen3" />
+<img src="https://img.shields.io/badge/Supabase%20%26%20Prisma-141413?style=for-the-badge&logo=supabase&logoColor=D97757" alt="Supabase & Prisma" />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-141413?style=for-the-badge&logo=android&logoColor=D97757" alt="Jetpack Compose" />
 
 </div>
 
@@ -175,14 +175,14 @@ Medicare pairs a clean, patient-friendly storefront with an enterprise-grade RES
 The frontend is built with Next.js App Router, React, and Tailwind CSS backed by Cloudinary-hosted assets. On the backend, an Express + TypeScript service enforces JWT + RBAC permissions, Zod input validation, rate limiting, and XSS sanitization over a comprehensive Prisma + PostgreSQL schema (with Supabase Auth/Storage, Redis caching, PDFKit invoice generation, OCR helpers, Resend emails, and Swagger API docs).
 
 <p>
-<img src="https://img.shields.io/badge/Next.js-0B0A14?style=flat-square&logo=nextdotjs&logoColor=A78BFA" alt="Next.js" />
-<img src="https://img.shields.io/badge/TypeScript-0B0A14?style=flat-square&logo=typescript&logoColor=A78BFA" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Express-0B0A14?style=flat-square&logo=express&logoColor=A78BFA" alt="Express" />
-<img src="https://img.shields.io/badge/Prisma-0B0A14?style=flat-square&logo=prisma&logoColor=A78BFA" alt="Prisma" />
-<img src="https://img.shields.io/badge/PostgreSQL-0B0A14?style=flat-square&logo=postgresql&logoColor=A78BFA" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Supabase-0B0A14?style=flat-square&logo=supabase&logoColor=A78BFA" alt="Supabase" />
-<img src="https://img.shields.io/badge/Redis-0B0A14?style=flat-square&logo=redis&logoColor=A78BFA" alt="Redis" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0B0A14?style=flat-square&logo=tailwindcss&logoColor=A78BFA" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Next.js-141413?style=flat-square&logo=nextdotjs&logoColor=D97757" alt="Next.js" />
+<img src="https://img.shields.io/badge/TypeScript-141413?style=flat-square&logo=typescript&logoColor=D97757" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Express-141413?style=flat-square&logo=express&logoColor=D97757" alt="Express" />
+<img src="https://img.shields.io/badge/Prisma-141413?style=flat-square&logo=prisma&logoColor=D97757" alt="Prisma" />
+<img src="https://img.shields.io/badge/PostgreSQL-141413?style=flat-square&logo=postgresql&logoColor=D97757" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Supabase-141413?style=flat-square&logo=supabase&logoColor=D97757" alt="Supabase" />
+<img src="https://img.shields.io/badge/Redis-141413?style=flat-square&logo=redis&logoColor=D97757" alt="Redis" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-141413?style=flat-square&logo=tailwindcss&logoColor=D97757" alt="Tailwind CSS" />
 </p>
 
 | Category | Details |
@@ -215,13 +215,13 @@ Built across both the **NEXA PM** workspace and the **SPA Admin Portal**, the sy
 The Python Flask API uses JWT authentication, MongoDB Atlas (`pymongo`) / SQLite persistence, and a 6-stage allocation pipeline weighting skill match (35%), availability (25%), experience, past performance, and workload balance penalties. On save, ReportLab compiles a structured PDF brief and dispatches SMTP email notifications alongside in-app inbox alerts; the React + Vite frontend uses Recharts, Tailwind CSS, and Radix/shadcn UI with resilient fallback handling.
 
 <p>
-<img src="https://img.shields.io/badge/React-0B0A14?style=flat-square&logo=react&logoColor=A78BFA" alt="React" />
-<img src="https://img.shields.io/badge/Vite-0B0A14?style=flat-square&logo=vite&logoColor=A78BFA" alt="Vite" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0B0A14?style=flat-square&logo=tailwindcss&logoColor=A78BFA" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Python-0B0A14?style=flat-square&logo=python&logoColor=A78BFA" alt="Python" />
-<img src="https://img.shields.io/badge/Flask-0B0A14?style=flat-square&logo=flask&logoColor=A78BFA" alt="Flask" />
-<img src="https://img.shields.io/badge/MongoDB-0B0A14?style=flat-square&logo=mongodb&logoColor=A78BFA" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Vercel-0B0A14?style=flat-square&logo=vercel&logoColor=A78BFA" alt="Vercel" />
+<img src="https://img.shields.io/badge/React-141413?style=flat-square&logo=react&logoColor=D97757" alt="React" />
+<img src="https://img.shields.io/badge/Vite-141413?style=flat-square&logo=vite&logoColor=D97757" alt="Vite" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-141413?style=flat-square&logo=tailwindcss&logoColor=D97757" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Python-141413?style=flat-square&logo=python&logoColor=D97757" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-141413?style=flat-square&logo=flask&logoColor=D97757" alt="Flask" />
+<img src="https://img.shields.io/badge/MongoDB-141413?style=flat-square&logo=mongodb&logoColor=D97757" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Vercel-141413?style=flat-square&logo=vercel&logoColor=D97757" alt="Vercel" />
 </p>
 
 | Category | Details |
@@ -253,13 +253,13 @@ On the desktop, **J.A.R.V.I.S** understands natural English, Tamil, and Tanglish
 The desktop assistant combines dual STT/TTS engines (`en-IN` &amp; `ta-IN`, Windows SAPI + gTTS/PyGame), speaker verification (0.978 match score), `psutil` hardware metrics, and a FastAPI + WebSocket HUD. **Jarvis AI** pairs a React + TypeScript frontend (`react-markdown`, `highlight.js`, `Transformers.js` WebGPU fallback) with a FastAPI backend running `Qwen3-0.6B` locally on PyTorch CPU.
 
 <p>
-<img src="https://img.shields.io/badge/Python-0B0A14?style=flat-square&logo=python&logoColor=A78BFA" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-0B0A14?style=flat-square&logo=fastapi&logoColor=A78BFA" alt="FastAPI" />
-<img src="https://img.shields.io/badge/PyTorch-0B0A14?style=flat-square&logo=pytorch&logoColor=A78BFA" alt="PyTorch" />
-<img src="https://img.shields.io/badge/Hugging%20Face-0B0A14?style=flat-square&logo=huggingface&logoColor=A78BFA" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/React-0B0A14?style=flat-square&logo=react&logoColor=A78BFA" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-0B0A14?style=flat-square&logo=typescript&logoColor=A78BFA" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Docker-0B0A14?style=flat-square&logo=docker&logoColor=A78BFA" alt="Docker" />
+<img src="https://img.shields.io/badge/Python-141413?style=flat-square&logo=python&logoColor=D97757" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-141413?style=flat-square&logo=fastapi&logoColor=D97757" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PyTorch-141413?style=flat-square&logo=pytorch&logoColor=D97757" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Hugging%20Face-141413?style=flat-square&logo=huggingface&logoColor=D97757" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/React-141413?style=flat-square&logo=react&logoColor=D97757" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-141413?style=flat-square&logo=typescript&logoColor=D97757" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Docker-141413?style=flat-square&logo=docker&logoColor=D97757" alt="Docker" />
 </p>
 
 | Category | Details |
@@ -291,12 +291,12 @@ Designed to turn fragmented agricultural datasets into actionable guidance, Agri
 Structured as a clean monorepo separating a Next.js 14 + TypeScript frontend (`web/`) from a Python FastAPI backend (`api/`). The API combines async SQLAlchemy + PostgreSQL (`pgvector`) for semantic retrieval, DuckDB for fast analytical queries, PyMuPDF for document ingestion, Google GenAI integration, and OpenAPI-generated TypeScript contracts (`contract/`) so frontend and backend types stay synchronized.
 
 <p>
-<img src="https://img.shields.io/badge/Next.js-0B0A14?style=flat-square&logo=nextdotjs&logoColor=A78BFA" alt="Next.js" />
-<img src="https://img.shields.io/badge/TypeScript-0B0A14?style=flat-square&logo=typescript&logoColor=A78BFA" alt="TypeScript" />
-<img src="https://img.shields.io/badge/FastAPI-0B0A14?style=flat-square&logo=fastapi&logoColor=A78BFA" alt="FastAPI" />
-<img src="https://img.shields.io/badge/PostgreSQL-0B0A14?style=flat-square&logo=postgresql&logoColor=A78BFA" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/DuckDB-0B0A14?style=flat-square&logo=duckdb&logoColor=A78BFA" alt="DuckDB" />
-<img src="https://img.shields.io/badge/Docker-0B0A14?style=flat-square&logo=docker&logoColor=A78BFA" alt="Docker" />
+<img src="https://img.shields.io/badge/Next.js-141413?style=flat-square&logo=nextdotjs&logoColor=D97757" alt="Next.js" />
+<img src="https://img.shields.io/badge/TypeScript-141413?style=flat-square&logo=typescript&logoColor=D97757" alt="TypeScript" />
+<img src="https://img.shields.io/badge/FastAPI-141413?style=flat-square&logo=fastapi&logoColor=D97757" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PostgreSQL-141413?style=flat-square&logo=postgresql&logoColor=D97757" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/DuckDB-141413?style=flat-square&logo=duckdb&logoColor=D97757" alt="DuckDB" />
+<img src="https://img.shields.io/badge/Docker-141413?style=flat-square&logo=docker&logoColor=D97757" alt="Docker" />
 </p>
 
 | Category | Details |
@@ -328,12 +328,12 @@ Rather than a static personal website, this portfolio turns scrolling into a pit
 Built with Next.js 14, React Three Fiber, Drei, and Three.js using a Draco + WebP compressed GLB model (`car.glb`) and `MeshReflectorMaterial` + Bloom postprocessing. GSAP `ScrollTrigger` drives the camera rig, Framer Motion handles staggered HUD reveals, Lenis powers smooth scrolling, and adaptive device detection scales graphics quality and respects `prefers-reduced-motion`.
 
 <p>
-<img src="https://img.shields.io/badge/Next.js-0B0A14?style=flat-square&logo=nextdotjs&logoColor=A78BFA" alt="Next.js" />
-<img src="https://img.shields.io/badge/React-0B0A14?style=flat-square&logo=react&logoColor=A78BFA" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-0B0A14?style=flat-square&logo=typescript&logoColor=A78BFA" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Three.js-0B0A14?style=flat-square&logo=threedotjs&logoColor=A78BFA" alt="Three.js" />
-<img src="https://img.shields.io/badge/GSAP-0B0A14?style=flat-square&logo=greensock&logoColor=A78BFA" alt="GSAP" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0B0A14?style=flat-square&logo=tailwindcss&logoColor=A78BFA" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Next.js-141413?style=flat-square&logo=nextdotjs&logoColor=D97757" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-141413?style=flat-square&logo=react&logoColor=D97757" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-141413?style=flat-square&logo=typescript&logoColor=D97757" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Three.js-141413?style=flat-square&logo=threedotjs&logoColor=D97757" alt="Three.js" />
+<img src="https://img.shields.io/badge/GSAP-141413?style=flat-square&logo=greensock&logoColor=D97757" alt="GSAP" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-141413?style=flat-square&logo=tailwindcss&logoColor=D97757" alt="Tailwind CSS" />
 </p>
 
 | Category | Details |
@@ -366,10 +366,10 @@ Native Android applications built in Kotlin and Java using Android Studio — ex
 Configured with Gradle Kotlin DSL (`build.gradle.kts`), AndroidX Core KTX, Jetpack Compose BOM, Material 3 components, and Espresso/JUnit test scaffolding.
 
 <p>
-<img src="https://img.shields.io/badge/Kotlin-0B0A14?style=flat-square&logo=kotlin&logoColor=A78BFA" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Java-0B0A14?style=flat-square&logo=openjdk&logoColor=A78BFA" alt="Java" />
-<img src="https://img.shields.io/badge/Jetpack%20Compose-0B0A14?style=flat-square&logo=jetpackcompose&logoColor=A78BFA" alt="Jetpack Compose" />
-<img src="https://img.shields.io/badge/Android%20Studio-0B0A14?style=flat-square&logo=androidstudio&logoColor=A78BFA" alt="Android Studio" />
+<img src="https://img.shields.io/badge/Kotlin-141413?style=flat-square&logo=kotlin&logoColor=D97757" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Java-141413?style=flat-square&logo=openjdk&logoColor=D97757" alt="Java" />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-141413?style=flat-square&logo=jetpackcompose&logoColor=D97757" alt="Jetpack Compose" />
+<img src="https://img.shields.io/badge/Android%20Studio-141413?style=flat-square&logo=androidstudio&logoColor=D97757" alt="Android Studio" />
 </p>
 
 | Category | Details |
@@ -405,13 +405,13 @@ Configured with Gradle Kotlin DSL (`build.gradle.kts`), AndroidX Core KTX, Jetpa
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shankar23-hub&theme=aura_dark" alt="Shankar GitHub Stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shankar23-hub&theme=aura_dark" alt="Top Languages" />
+<img src="https://github-readme-stats-fast.vercel.app/api?username=shankar23-hub&show_icons=true&hide_border=true&bg_color=141413&title_color=D97757&icon_color=D97757&text_color=FAF9F5&ring_color=D97757" alt="Shankar GitHub Stats" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=shankar23-hub&layout=compact&hide_border=true&bg_color=141413&title_color=D97757&text_color=FAF9F5" alt="Top Languages" />
 
 <br />
 <br />
 
-<img src="https://streak-stats.demolab.com?user=shankar23-hub&hide_border=true&background=0B0A14&stroke=7C3AED&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=shankar23-hub&hide_border=true&background=141413&stroke=D97757&ring=D97757&fire=E89B7E&currStreakLabel=D97757&sideLabels=B0AEA5&currStreakNum=FAF9F5&sideNums=FAF9F5&dates=B0AEA5" alt="GitHub Streak" />
 
 </div>
 
@@ -421,7 +421,7 @@ Configured with Gradle Kotlin DSL (`build.gradle.kts`), AndroidX Core KTX, Jetpa
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shankar23-hub&theme=aura_dark" width="100%" alt="Contribution Graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shankar23-hub&theme=gruvbox" width="100%" alt="Contribution Graph" />
 
 </div>
 
@@ -445,10 +445,10 @@ Configured with Gradle Kotlin DSL (`build.gradle.kts`), AndroidX Core KTX, Jetpa
 
 <div align="center">
 
-<a href="https://gshankaranarayanan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-gshankaranarayanan.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B0A14" alt="Portfolio" /></a>
-<a href="https://github.com/shankar23-hub"><img src="https://img.shields.io/badge/GitHub-shankar23--hub-6D28D9?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0A14" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-Shankaranarayanan%20G-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0A14" alt="LinkedIn" /></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-4C1D95?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0A14" alt="Email" /></a>
+<a href="https://gshankaranarayanan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-gshankaranarayanan.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=FAF9F5&labelColor=141413" alt="Portfolio" /></a>
+<a href="https://github.com/shankar23-hub"><img src="https://img.shields.io/badge/GitHub-shankar23--hub-C96747?style=for-the-badge&logo=github&logoColor=FAF9F5&labelColor=141413" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-Shankaranarayanan%20G-B85A3A?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=141413" alt="LinkedIn" /></a>
+<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-8F4229?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=141413" alt="Email" /></a>
 
 <br />
 <br />

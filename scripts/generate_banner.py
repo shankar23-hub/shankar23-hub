@@ -84,9 +84,9 @@ A("<title>SHANKAR — Shankaranarayanan G</title>")
 A("<defs>")
 A(
     '<linearGradient id="ink" x1="0" y1="0" x2="1" y2="0.35">'
-    '<stop offset="0" stop-color="#C4B5FD"/>'
-    '<stop offset="0.5" stop-color="#A78BFA"/>'
-    '<stop offset="1" stop-color="#818CF8"/></linearGradient>'
+    '<stop offset="0" stop-color="#F0B7A4"/>'
+    '<stop offset="0.5" stop-color="#D97757"/>'
+    '<stop offset="1" stop-color="#B85A3A"/></linearGradient>'
 )
 
 # one clip per line, so each row types independently, top to bottom
@@ -120,21 +120,21 @@ A(
 A("</clipPath>")
 A("</defs>")
 
-# panel — matches a GitHub dark-mode code block
+# panel — Claude AI warm charcoal surface
 A(
     f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="8" '
-    f'fill="#161B22" stroke="#30363D"/>'
+    f'fill="#141413" stroke="#302E2B"/>'
 )
 
 # prompt line
 A(
     f'<g clip-path="url(#cp)"><text x="{PAD}" y="{Y_PROMPT}" '
-    f'font-family="{MONO}" font-size="{FS_S}" fill="#8B949E" '
+    f'font-family="{MONO}" font-size="{FS_S}" fill="#B0AEA5" '
     f'xml:space="preserve">{esc(PROMPT)}</text></g>'
 )
 A(
     f'<rect x="{PAD}" y="{Y_PROMPT - 11}" width="{round(CW_S, 2)}" height="14" '
-    f'fill="#C4B5FD" opacity="0">'
+    f'fill="#D97757" opacity="0">'
     f'<set attributeName="opacity" to="0.9" begin="{T_PROMPT}s"/>'
     f'<animate attributeName="x" calcMode="discrete" '
     f'values="{steps(PAD, SPAN_P, len(PROMPT))}" dur="{D_PROMPT}s" '
@@ -153,7 +153,7 @@ for i, row in enumerate(ROWS):
         f'xml:space="preserve">{esc(row)}</text></g>'
     )
     A(
-        f'<rect x="{PAD}" y="{y - 15}" width="6" height="19" fill="#C4B5FD" '
+        f'<rect x="{PAD}" y="{y - 15}" width="6" height="19" fill="#D97757" '
         f'opacity="0">'
         f'<set attributeName="opacity" to="0.85" begin="{begin}s"/>'
         f'<animate attributeName="x" calcMode="discrete" '
@@ -166,14 +166,14 @@ for i, row in enumerate(ROWS):
 # tagline
 A(
     f'<g clip-path="url(#ct)"><text x="{PAD}" y="{Y_TAG}" '
-    f'font-family="{MONO}" font-size="{FS_S}" fill="#A78BFA" '
+    f'font-family="{MONO}" font-size="{FS_S}" fill="#E89B7E" '
     f'xml:space="preserve">{esc(TAGLINE)}</text></g>'
 )
 
 # trailing cursor: rides the tagline, then blinks forever
 A(
     f'<rect x="{PAD}" y="{Y_TAG - 11}" width="{round(CW_S, 2)}" height="14" '
-    f'fill="#C4B5FD" opacity="0">'
+    f'fill="#D97757" opacity="0">'
     f'<set attributeName="opacity" to="0.9" begin="{T_TAG}s"/>'
     f'<animate attributeName="x" calcMode="discrete" '
     f'values="{steps(PAD, SPAN_T, len(TAGLINE))}" dur="{D_TAG}s" '
