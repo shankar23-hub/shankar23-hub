@@ -445,11 +445,7 @@ Configured with Gradle Kotlin DSL (`build.gradle.kts`), AndroidX Core KTX, Jetpa
 
 <div align="center">
 
-<<<<<<< HEAD
 <a href="https://shankar-portfolio-tawny.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-shankar--portfolio--tawny.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=FAF9F5&labelColor=141413" alt="Portfolio" /></a>
-=======
-<a href="https://gshankaranarayanan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-shankar-portfolio-tawny.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=FAF9F5&labelColor=141413" alt="Portfolio" /></a>
->>>>>>> a5a55ebcabe9ac0b7581157e93a6f291215ded4d
 <a href="https://github.com/shankar23-hub"><img src="https://img.shields.io/badge/GitHub-shankar23--hub-C96747?style=for-the-badge&logo=github&logoColor=FAF9F5&labelColor=141413" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-Shankaranarayanan%20G-B85A3A?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=141413" alt="LinkedIn" /></a>
 <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-8F4229?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=141413" alt="Email" /></a>
