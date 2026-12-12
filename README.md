@@ -18,7 +18,7 @@
   TODO before pushing:
     - Update the LinkedIn URL and Email address badges below with your real
       handle and email address (currently placeholders).
-    - Verify your deployed Portfolio URL (currently gshankaranarayanan.vercel.app).
+    - Portfolio URL: https://shankar-portfolio-tawny.vercel.app/
     - Run the "Generate Snake" GitHub Action once under Actions -> Generate Snake
       so the `output` branch creates snake.svg and snake-dark.svg.
   ============================================================================
@@ -43,7 +43,7 @@
 <br />
 <br />
 
-<a href="https://gshankaranarayanan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-gshankaranarayanan.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=FAF9F5&labelColor=141413" alt="Portfolio" /></a>
+<a href="https://shankar-portfolio-tawny.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-shankar--portfolio--tawny.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=FAF9F5&labelColor=141413" alt="Portfolio" /></a>
 <a href="https://github.com/shankar23-hub"><img src="https://img.shields.io/badge/GitHub-shankar23--hub-C96747?style=for-the-badge&logo=github&logoColor=FAF9F5&labelColor=141413" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-Shankaranarayanan%20G-B85A3A?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=141413" alt="LinkedIn" /></a>
 <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-8F4229?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=141413" alt="Email" /></a>
@@ -68,7 +68,7 @@ I care deeply about turning complex workflows into clean, approachable interface
 |---|---|
 | **Name** | Shankaranarayanan G (Shankar) |
 | **Location** | India |
-| **Portfolio** | [gshankaranarayanan.vercel.app](https://gshankaranarayanan.vercel.app/) |
+| **Portfolio** | [shankar-portfolio-tawny.vercel.app](https://shankar-portfolio-tawny.vercel.app/) |
 | **Focus** | Full-Stack Web Development · Mobile App Development · UI/UX Design |
 
 ---
@@ -344,7 +344,7 @@ Built with Next.js 14, React Three Fiber, Drei, and Three.js using a Draco + Web
 | **Performance** | Draco-compressed 3D geometry, dynamic import code splitting, and low-power mobile fallback |
 | **Scalability** | Modular section components and shared scroll/animation utilities |
 | **Status** | Live / Active |
-| **Live Site** | [gshankaranarayanan.vercel.app](https://gshankaranarayanan.vercel.app/) |
+| **Live Site** | [shankar-portfolio-tawny.vercel.app](https://shankar-portfolio-tawny.vercel.app/) |
 
 </details>
 
@@ -445,7 +445,7 @@ Configured with Gradle Kotlin DSL (`build.gradle.kts`), AndroidX Core KTX, Jetpa
 
 <div align="center">
 
-<a href="https://gshankaranarayanan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-gshankaranarayanan.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=FAF9F5&labelColor=141413" alt="Portfolio" /></a>
+<a href="https://shankar-portfolio-tawny.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-shankar--portfolio--tawny.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=FAF9F5&labelColor=141413" alt="Portfolio" /></a>
 <a href="https://github.com/shankar23-hub"><img src="https://img.shields.io/badge/GitHub-shankar23--hub-C96747?style=for-the-badge&logo=github&logoColor=FAF9F5&labelColor=141413" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-Shankaranarayanan%20G-B85A3A?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=141413" alt="LinkedIn" /></a>
 <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-8F4229?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=141413" alt="Email" /></a>
@@ -466,6 +466,6 @@ Open to full-stack engineering, mobile development, UI/UX collaborations, and pr
 <br />
 <br />
 
-<samp><b>Shankaranarayanan G</b> · India · <a href="https://gshankaranarayanan.vercel.app/">gshankaranarayanan.vercel.app</a></samp>
+<samp><b>Shankaranarayanan G</b> · India · <a href="https://shankar-portfolio-tawny.vercel.app/">shankar-portfolio-tawny.vercel.app</a></samp>
 
 </div>
