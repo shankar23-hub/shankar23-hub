@@ -15,12 +15,11 @@
   change the banner, ALSO change the filename (banner.svg -> banner-2.svg) and
   update the src below. A new path is the only guaranteed cache bust.
 
-  TODO before pushing:
-    - Update the LinkedIn URL and Email address badges below with your real
-      handle and email address (currently placeholders).
-    - Portfolio URL: https://shankar-portfolio-tawny.vercel.app/
-    - Run the "Generate Snake" GitHub Action once under Actions -> Generate Snake
-      so the `output` branch creates snake.svg and snake-dark.svg.
+  Configured links:
+    - Portfolio: https://shankar-portfolio-tawny.vercel.app/
+    - LinkedIn: https://www.linkedin.com/in/g-shankara-narayanan-53b905372
+    - Email: shankaranarayanan0702@gmail.com
+    - Contribution Snake: .github/workflows/snake.yml (outputs to `output` branch)
   ============================================================================
 -->
 
@@ -45,8 +44,8 @@
 
 <a href="https://shankar-portfolio-tawny.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-shankar--portfolio--tawny.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=FAF9F5&labelColor=141413" alt="Portfolio" /></a>
 <a href="https://github.com/shankar23-hub"><img src="https://img.shields.io/badge/GitHub-shankar23--hub-C96747?style=for-the-badge&logo=github&logoColor=FAF9F5&labelColor=141413" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-Shankaranarayanan%20G-B85A3A?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=141413" alt="LinkedIn" /></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-8F4229?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=141413" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/g-shankara-narayanan-53b905372"><img src="https://img.shields.io/badge/LinkedIn-Shankaranarayanan%20G-B85A3A?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=141413" alt="LinkedIn" /></a>
+<a href="mailto:shankaranarayanan0702@gmail.com"><img src="https://img.shields.io/badge/Email-shankaranarayanan0702%40gmail.com-8F4229?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=141413" alt="Email" /></a>
 
 <br />
 <br />
@@ -447,8 +446,8 @@ Configured with Gradle Kotlin DSL (`build.gradle.kts`), AndroidX Core KTX, Jetpa
 
 <a href="https://shankar-portfolio-tawny.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-shankar--portfolio--tawny.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=FAF9F5&labelColor=141413" alt="Portfolio" /></a>
 <a href="https://github.com/shankar23-hub"><img src="https://img.shields.io/badge/GitHub-shankar23--hub-C96747?style=for-the-badge&logo=github&logoColor=FAF9F5&labelColor=141413" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-Shankaranarayanan%20G-B85A3A?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=141413" alt="LinkedIn" /></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-8F4229?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=141413" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/g-shankara-narayanan-53b905372"><img src="https://img.shields.io/badge/LinkedIn-Shankaranarayanan%20G-B85A3A?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=141413" alt="LinkedIn" /></a>
+<a href="mailto:shankaranarayanan0702@gmail.com"><img src="https://img.shields.io/badge/Email-shankaranarayanan0702%40gmail.com-8F4229?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=141413" alt="Email" /></a>
 
 <br />
 <br />
