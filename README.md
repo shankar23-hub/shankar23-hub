@@ -68,7 +68,7 @@ I care deeply about turning complex workflows into clean, approachable interface
 |---|---|
 | **Name** | Shankaranarayanan G (Shankar) |
 | **Location** | India |
-| **Portfolio** | [gshankaranarayanan.vercel.app](https://gshankaranarayanan.vercel.app/) |
+| **Portfolio** | [shankar-portfolio-tawny.vercel.app](https://shankar-portfolio-tawny.vercel.app/) |
 | **Focus** | Full-Stack Web Development · Mobile App Development · UI/UX Design |
 
 ---
